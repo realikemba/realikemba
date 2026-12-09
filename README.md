@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Imo Bright Ikemba 👋
+Aspiring **SOC Analyst** with hands-on training in security monitoring, incident response and network analysis.
 
-<!--
-**realikemba/realikemba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 Education & Training
+- **MSc Trusted AI and Blockchain Technology** (in progress) – Southern Federal University, Institute of Computer Technologies and Information Security
+- **TechCrush Cybersecurity Track – Cohort 9** (2026) – SOC operations, SIEM, incident response, network security
 
-Here are some ideas to get you started:
+- ## 🛡️ Featured Projects (TechCrush Capstone)
+| Project | What it shows |
+|---|---|
+| [Wazuh SIEM Detection Lab](https://github.com/realikemba/wazuh-siem-detection-lab) | SIEM deployment, log monitoring, attack detection, rule tuning |
+| [Incident Response Playbooks](https://github.com/realikemba/incident-response-playbooks) | Phishing, ransomware and insider-threat playbooks, escalation |
+| [Network Security Analysis](https://github.com/realikemba/network-security-analysis) | Network design, Nmap scanning, Wireshark analysis, encryption |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Tools
+Wazuh · Wireshark · Nmap · Kali Linux · Ubuntu · Cisco Packet Tracer · OpenSSL · VMware
+
+## 📫 Contact
+[LinkedIn](## 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/bright-imo-3b5b7694). i.bright@yahoo.com
